@@ -1,0 +1,12 @@
+.ipynb_checkpoints
+.vscode
+.DS_Store
+.vscode
+.DS_Store
+.venv
+
+# dataset and model files
+phishing_email.csv
+phishing_model
+results
+__pycache__
